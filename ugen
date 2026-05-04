@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>能鉅科技 NeGu Technology</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto;
+      color: #E5E7EB;
+      background: linear-gradient(135deg, #0A0F1C, #05070D);
+    }
+
+    header {
+      padding: 20px 40px;
+      font-weight: 600;
+      font-size: 18px;
+      color: #fff;
+      letter-spacing: 1px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 140px 20px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      margin-bottom: 20px;
+      background: linear-gradient(90deg, #00F0FF, #8B5CF6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #9CA3AF;
+    }
+
+    .section {
+      padding: 80px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .section h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      padding: 24px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 25px rgba(59,130,246,0.25);
+      border: 1px solid rgba(0,240,255,0.5);
+    }
+
+    .card h3 {
+      color: #fff;
+    }
+
+    .card p {
+      color: #9CA3AF;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #6B7280;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  能鉅科技 NeGu Technology
+</header>
+
+<section class="hero">
+  <h1>打造智慧製造的未來</h1>
+  <p>Intelligent Automation for Smart Manufacturing</p>
+</section>
+
+<section class="section">
+  <h2>關於我們</h2>
+  <p>
+    能鉅科技專注於智慧製造與自動化整合，提供企業高效、穩定的工業解決方案，
+    協助客戶實現數位轉型與產線優化。
+  </p>
+</section>
+
+<section class="section">
+  <h2>核心服務</h2>
+  <div class="services">
+    <div class="card">
+      <h3>智動化整合</h3>
+      <p>整合PLC與設備控制，提升產線效率。</p>
+    </div>
+    <div class="card">
+      <h3>數據監控</h3>
+      <p>即時掌握生產數據與設備狀態。</p>
+    </div>
+    <div class="card">
+      <h3>視覺檢測</h3>
+      <p>導入影像技術提升品質控管。</p>
+    </div>
+    <div class="card">
+      <h3>客製軟體</h3>
+      <p>依需求打造專屬系統解決方案。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>聯絡我們</h2>
+  <p>Email: info@negutech.com.tw</p>
+</section>
+
+<footer>
+  © 2026 能鉅科技 NeGu Technology
+</footer>
+
+</body>
+</html>
